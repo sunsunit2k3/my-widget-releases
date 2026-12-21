@@ -9,6 +9,7 @@ Giao diện bên trong ứng dụng dùng **Jetpack Compose** và **Kyant0 Backd
 - **Bản mới nhất:** [Tải APK tại GitHub Releases](https://github.com/sunsunit2k3/my-widget-releases/releases/latest)
 - **Yêu cầu:** Thiết bị Android 13 (API 33) trở lên, kiến trúc `arm64-v8a` (tối ưu cho HONOR MagicOS).
 - **Cập nhật tự động:** Từ bản đã cài, vào **Cài đặt → Kiểm tra cập nhật** để tải và cài đè bản mới.
+- **Lịch sử thay đổi:** [CHANGELOG.md](CHANGELOG.md)
 
 > Kho này chỉ chứa bản cài đặt APK. Hai mục **Source code** do GitHub tự tạo chỉ gồm tệp README này.
 
