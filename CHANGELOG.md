@@ -2,6 +2,10 @@
 
 Mọi thay đổi đáng chú ý của **My Widget cho HONOR MagicOS** được ghi theo từng bản phát hành (`arm64-v8a`, Android 13 trở lên). Ngày ghi theo giờ Việt Nam (`UTC+7`).
 
+## [0.5.7] - 2026-12-21
+### Đã thêm
+- **Lịch sử cập nhật trong ứng dụng**: mở offline bằng nút **Lịch sử cập nhật** hoặc chạm dòng phiên bản trong tab **Cài đặt**, hiển thị dạng modal kính lỏng kèm huy hiệu bản hiện tại.
+
 ## [0.5.6] - 2026-12-21
 ### Đã sửa
 - **Thanh điều hướng kính lỏng**: khi kéo qua các tab chỉ trượt giọt kính và rung nhẹ, chỉ chuyển trang sau khi thả tay; tự trả mượt về tab cũ nếu thao tác bị hủy.
