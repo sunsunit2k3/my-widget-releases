@@ -2,6 +2,10 @@
 
 Mọi thay đổi đáng chú ý của **My Widget cho HONOR MagicOS** được ghi theo từng bản phát hành (`arm64-v8a`, Android 13 trở lên). Ngày ghi theo giờ Việt Nam (`UTC+7`).
 
+## [0.5.10] - 2026-12-22
+### Đã sửa
+- Sửa lỗi **INSTALL_FAILED_TEST_ONLY** khi cài bản 0.5.9. Có thể cập nhật trực tiếp từ 0.5.8 mà không cần gỡ ứng dụng.
+
 ## [0.5.9] - 2026-12-22
 ### Đã thêm
 - **Pin thông minh 2 × 2** hiển thị mức pin, trạng thái sạc, nhiệt độ và số chu kỳ trên thiết bị hỗ trợ. Chạm thẻ để cập nhật cả hai mẫu.
