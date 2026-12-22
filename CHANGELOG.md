@@ -2,6 +2,16 @@
 
 Mọi thay đổi đáng chú ý của **My Widget cho HONOR MagicOS** được ghi theo từng bản phát hành (`arm64-v8a`, Android 13 trở lên). Ngày ghi theo giờ Việt Nam (`UTC+7`).
 
+## [0.5.11] - 2026-12-22
+### Đã thêm
+- Tab **Thời tiết** có sáu biểu tượng động chạy ngoại tuyến. Rive hiển thị nắng, Lottie hiển thị mây, mưa, dông, tuyết và sương mù.
+- Thêm sóng nước cho **Uống nước**, vòng năng lượng cho **Pin thông minh** và ba vòng đồng tâm cho **Hiệu năng máy**. Các vòng chuyển động trong bộ sưu tập và hiển thị số liệu theo lần cập nhật trên màn hình chính.
+- Bổ sung giọt nước đọng và trượt trên kính khi chọn hiệu ứng mưa.
+
+### Đã sửa
+- Tên phường, xã dài tự xuống dòng trên thẻ thời tiết. **Lịch tháng mini** dành riêng một dòng cho tháng và năm.
+- Các thẻ pin và uống nước cập nhật khi thay đổi tùy chọn hiệu ứng thời tiết cho mọi widget.
+
 ## [0.5.10] - 2026-12-22
 ### Đã sửa
 - Sửa lỗi **INSTALL_FAILED_TEST_ONLY** khi cài bản 0.5.9. Có thể cập nhật trực tiếp từ 0.5.8 mà không cần gỡ ứng dụng.
