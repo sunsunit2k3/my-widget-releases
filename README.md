@@ -1,6 +1,6 @@
 # My Widget cho HONOR MagicOS
 
-Bộ **15 widget Liquid Glass gốc** dành cho màn hình chính HONOR MagicOS, gồm giờ, lịch âm dương Việt Nam, thời tiết, chất lượng không khí & UV, bản đồ Việt Nam, giá xăng dầu, giá vàng, tỷ giá ngoại tệ, thông tin máy, ghi chú, đếm ngược, uống nước và mã QR.
+Bộ **17 widget Liquid Glass gốc** dành cho màn hình chính HONOR MagicOS, gồm giờ, lịch âm dương Việt Nam, thời tiết, chất lượng không khí & UV, bản đồ Việt Nam, giá xăng dầu, giá vàng, tỷ giá ngoại tệ, thông tin máy, pin thông minh, ghi chú, đếm ngược, uống nước và mã QR.
 
 Giao diện bên trong ứng dụng dùng **Jetpack Compose** và **Kyant0 Backdrop** (hiệu ứng kính lỏng AGSL thời gian thực trên Android 13+), còn các thẻ trên màn hình chính dùng cơ chế **Liquid Glass gốc của launcher MagicOS**.
 
@@ -11,9 +11,9 @@ Giao diện bên trong ứng dụng dùng **Jetpack Compose** và **Kyant0 Backd
 - **Cập nhật tự động:** Từ bản đã cài, vào **Cài đặt → Kiểm tra cập nhật** để tải và cài đè bản mới.
 - **Lịch sử thay đổi:** [CHANGELOG.md](CHANGELOG.md)
 
-> Kho này chỉ chứa bản cài đặt APK. Hai mục **Source code** do GitHub tự tạo chỉ gồm tệp README này.
+> Kho này chỉ chứa bản cài đặt APK. Hai mục **Source code** do GitHub tự tạo chỉ gồm tài liệu phát hành.
 
-## Danh sách 15 widget
+## Danh sách 17 widget
 
 | Widget | Kích thước | Nội dung chính |
 |---|---|---|
@@ -21,6 +21,8 @@ Giao diện bên trong ứng dụng dùng **Jetpack Compose** và **Kyant0 Backd
 | Lịch gọn | 2 × 2 | Giờ, ngày dương/âm, nhiệt độ và vị trí |
 | Đồng hồ kính lỏng | 4 × 2 | Giờ và phút kiểu số kính lỏng hoặc chữ trắng, hiệu ứng lật |
 | Bản đồ Việt Nam | 4 × 2 | Bản đồ địa hình ngoại tuyến (có Phú Quốc, Côn Đảo, Hoàng Sa, Trường Sa), chấm vị trí & địa chỉ xã/phường |
+| Pin thông minh | 2 × 2 | Mức pin, trạng thái sạc, nhiệt độ và số chu kỳ trên thiết bị hỗ trợ từ Android 14 |
+| Pin thông minh · Chi tiết | 4 × 2 | Thêm điện áp và công suất sạc ước tính tại pin |
 | Hiệu năng máy | 4 × 2 | Vòng đo CPU (kèm GHz), RAM, GPU/Pin, nhiệt độ pin và thanh bộ nhớ quang học |
 | Không khí & UV | 4 × 2 | Vòng phổ US AQI có vạch ngưỡng, PM2.5, PM10, tia UV và tên xã/phường |
 | Tỷ giá ngoại tệ | 4 × 2 | USD, EUR, JPY, KRW sang VND trên lưới 2 × 2, quy đổi nhanh `100¥` / `1k₩` và biến động |

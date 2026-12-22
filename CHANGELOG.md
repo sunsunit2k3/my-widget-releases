@@ -2,6 +2,15 @@
 
 Mọi thay đổi đáng chú ý của **My Widget cho HONOR MagicOS** được ghi theo từng bản phát hành (`arm64-v8a`, Android 13 trở lên). Ngày ghi theo giờ Việt Nam (`UTC+7`).
 
+## [0.5.9] - 2026-12-22
+### Đã thêm
+- **Pin thông minh 2 × 2** hiển thị mức pin, trạng thái sạc, nhiệt độ và số chu kỳ trên thiết bị hỗ trợ. Chạm thẻ để cập nhật cả hai mẫu.
+- **Pin thông minh 4 × 2** bổ sung điện áp và công suất sạc ước tính tại pin. Dấu **—** cho biết thông số không có hoặc không áp dụng.
+
+## [0.5.8] - 2026-12-22
+### Đã thêm
+- **Bật/tắt giờ trên widget khác**: thêm 3 công tắc **Ẩn / Hiện** riêng cho **Lịch và thời tiết**, **Lịch gọn** và **Bản đồ Việt Nam** trong tab **Đồng hồ → Giờ trên widget khác** (mặc định **Ẩn** để tránh lặp giờ với widget Đồng hồ, vẫn giữ hiệu ứng kính lỏng gốc MagicOS).
+
 ## [0.5.7] - 2026-12-21
 ### Đã thêm
 - **Lịch sử cập nhật trong ứng dụng**: mở offline bằng nút **Lịch sử cập nhật** hoặc chạm dòng phiên bản trong tab **Cài đặt**, hiển thị dạng modal kính lỏng kèm huy hiệu bản hiện tại.
